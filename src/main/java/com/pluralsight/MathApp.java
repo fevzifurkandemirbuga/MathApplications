@@ -9,6 +9,12 @@ public class MathApp {
         int highestSalary=Math.max(garySalary,bobSalary);
         System.out.println("Q-1:"+highestSalary);
 
+//        question-2
+        int carPrice=6500;
+        int truckPrice=40000;
+        System.out.println("Q-2:"+Math.min(carPrice,truckPrice));
+
+
 
 
     }
