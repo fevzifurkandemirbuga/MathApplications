@@ -39,6 +39,10 @@ public class MathApp {
         float number=-3.8f;
         System.out.println("Q-6"+Math.abs(number));
 
+        //        question-7
+        double random=Math.random();
+        System.out.println("Q-7:"+random);
+
 
 
 
