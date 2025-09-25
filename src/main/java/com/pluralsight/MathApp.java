@@ -23,6 +23,17 @@ public class MathApp {
         double num=5;
         System.out.println("Q-4:"+Math.sqrt(num));
 
+        //        question-5
+        int x1=5,y1=10;
+        int x2=85,y2=50;
+
+
+        int x=Math.abs(x1-x2),y=Math.abs(y1-y2);
+
+        double hypotenuse=Math.sqrt((x*x)+(y*y));
+
+        System.out.println("Q-5"+hypotenuse);
+
 
 
     }
