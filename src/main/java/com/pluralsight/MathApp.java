@@ -43,7 +43,14 @@ public class MathApp {
         double random=Math.random();
         System.out.println("Q-7:"+random);
 
+        //        question-8
+        int day=24;
+        int minInDays=day*24*60;
+        System.out.println("Q-8:"+minInDays);
 
+//        bonus
+        int miliSecondsInMinute=minInDays*60*60;
+        System.out.println("Q-8 Bonus:"+minInDays);
 
 
     }
