@@ -16,7 +16,7 @@ public class MathApp {
 
 //        question-3
         float radius=7.25f;
-        float pi=3.14f;
+        float pi=(float) Math.PI;
         System.out.println("Q-3:"+(pi*radius*radius));
 
         //        question-4
@@ -34,7 +34,6 @@ public class MathApp {
 
         System.out.println("Q-5"+hypotenuse);
 
-
 //        question-6
         float number=-3.8f;
         System.out.println("Q-6"+Math.abs(number));
@@ -50,7 +49,7 @@ public class MathApp {
 
 //        bonus
         int miliSecondsInMinute=minInDays*60*60;
-        System.out.println("Q-8 Bonus:"+minInDays);
+        System.out.println("Q-8 Bonus:"+miliSecondsInMinute);
 
 
     }
