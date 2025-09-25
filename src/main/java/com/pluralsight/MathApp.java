@@ -19,6 +19,9 @@ public class MathApp {
         float pi=3.14f;
         System.out.println("Q-3:"+(pi*radius*radius));
 
+        //        question-4
+        double num=5;
+        System.out.println("Q-4:"+Math.sqrt(num));
 
 
 
