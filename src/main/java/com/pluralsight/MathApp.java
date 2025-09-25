@@ -35,6 +35,12 @@ public class MathApp {
         System.out.println("Q-5"+hypotenuse);
 
 
+//        question-6
+        float number=-3.8f;
+        System.out.println("Q-6"+Math.abs(number));
+
+
+
 
     }
 }
